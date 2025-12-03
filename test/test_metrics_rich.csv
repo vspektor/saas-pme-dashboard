@@ -1,0 +1,25 @@
+﻿date,sales,customers,region,product
+2025-11-01,1200,10,North,Widget A
+2025-11-01,800,6,South,Widget B
+2025-11-01,600,4,East,Widget C
+2025-11-01,400,3,West,Service X
+2025-11-02,1500,12,North,Widget A
+2025-11-02,700,5,South,Widget B
+2025-11-02,500,3,West,Widget C
+2025-11-02,900,7,East,Service X
+2025-11-03,2000,15,North,Widget A
+2025-11-03,900,7,South,Widget B
+2025-11-03,750,5,East,Widget C
+2025-11-03,300,2,West,Service X
+2025-11-04,1800,13,North,Widget A
+2025-11-04,1100,8,South,Widget B
+2025-11-04,650,4,West,Widget C
+2025-11-04,950,6,East,Service X
+2025-11-05,2200,17,North,Widget A
+2025-11-05,1300,9,South,Widget B
+2025-11-05,900,6,East,Widget C
+2025-11-05,500,4,West,Service X
+2025-11-06,1700,14,North,Widget A
+2025-11-06,1200,8,South,Widget B
+2025-11-06,700,4,West,Widget C
+2025-11-06,600,3,East,Service X
